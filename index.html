@@ -3,77 +3,69 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
   <title>Seuh Zranmelo Daniel Ebenezer - Présentation</title>
 </head>
 <body>
 
   <!-- Navigation -->
   <nav>
-    <a href="#apropos">À propos</a>
-    <a href="#parcours">Parcours</a>
-    <a href="#competences">Compétences</a>
-    <a href="#contact">Contact</a>
+    <strong>Seuh Zranmelo Daniel Ebenezer</strong>
+    <div><a href="#apropos">À propos</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div>
+    <a href="https://github.com/danielleseuh-droid">Github</a>
   </nav>
 
   <!-- En-tête -->
   <header>
-    <h1>Seuh Zranmelo Daniel Ebenezer</h1>
+    <div>
+    <h1>SEUH ZRANMELO DANIEL EBENEZER</h1>
     <p>Étudiant en Licence 1 d'Informatique - Spécialité Cybersécurité</p>
-    <!-- Tu ajouteras ta photo plus tard -->
-    <img src="photo.jpg" alt="Photo de Seuh Zranmelo Daniel Ebenezer">
+    <a class="btn" href="#apropos">En savoir plus</a>
+    <a class="btn" href="#contact">Me contacter</a>
+    </div>
+    <div class="collage">
+      <img class="grande" src="image.png" alt="portrait">
+      <img src="image2.png" alt="Description de l'image 2">
+      <img src="image3.png" alt="Description de l'image 3">
+    </div>
   </header>
+  <section id="competences" class="centre">
+  <h2>Compétences et intérêts</h2>
+  <ul class="colonnes">
+    <li><h3>HTML</h3><p>Maîtrise des bases du langage HTML pour la création de pages web structurées.</p></li>
+    <li><h3>CSS</h3><p>Connaissance des principes de style et de mise en page pour améliorer l'apparence des sites web.</p></li>
+    <li><h3>Python</h3><p>Expérience dans la programmation orientée objet et la résolution de problèmes algorithmiques.</p></li>
+    <li><h3>Cybersécurité</h3><p>Intérêt pour les aspects de protection des données et la sécurité informatique.</p></li>
+  </ul>
+</section>
 
-  <!-- Section À propos de moi -->
-  <section id="apropos">
+<section id="apropos" class="moitie">
+  <div class="texte">
     <h2>À propos de moi</h2>
-    <p>
-      Je suis un jeune étudiant passionné des nouvelles technologies, désirant toujours apprendre et découvrir de nouveaux horizons en vue d'un épanouissement futur.
+    <p> Je suis un jeune étudiant passionné des nouvelles technologies, désirant toujours apprendre et découvrir de nouveaux horizons en vue d'un épanouissement futur.
       J'ai opté pour l'informatique parce que ce domaine prend de l'ampleur dans le monde d'aujourd'hui et je ne veux pas rester en reste ni ignorant sur le sujet.
       Mais j'ai aussi choisi l'informatique parce que j'en suis passionné depuis tout petit.
       J'aime ma filière.
     </p>
-  </section>
+  </div>
+  <img src="image4.png" alt="Image de moi">
+</section>
 
-  <!-- Section Parcours -->
-  <section id="parcours">
-    <h2>Parcours</h2>
-    <p>
-      Actuellement étudiant en Licence 1 d'Informatique, spécialité Cybersécurité.
+<section id="parcours" class="centre">
+  <h2>Parcours</h2>
+  <p>Actuellement étudiant en Licence 1 d'Informatique, spécialité Cybersécurité.
     </p>
-  </section>
+</section>
 
-  <!-- Section Compétences et centres d'intérêt -->
-  <section id="competences">
-    <h2>Compétences et centres d'intérêt</h2>
-    
-    <h3>Compétences</h3>
-    <ul>
-      <li>Python</li>
-      <li>Pseudocode</li>
-      <li>PHP</li>
-      <li>Pascal</li>
-      <li>Ruby</li>
-    </ul>
-
-    <h3>Centres d'intérêt</h3>
-    <ul>
-      <li>Amélioration en programmation et en code</li>
-      <li>Développement d'applications</li>
-      <li>Cybersécurité</li>
-      <li>Intelligence Artificielle</li>
-    </ul>
-  </section>
-
-  <!-- Section Contact -->
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>
-      Email : <a href="mailto:danielleseuh@gmail.com">danielleseuh@gmail.com</a>
-    </p>
-    <p>
+<section id="contact" class="centre">
+  <h2>Contact</h2>
+  <p>
+  <a href="mailto:danielleseuh@gmail.com">danielleseuh@gmail.com</a>
+  </p>
+  <p>
       GitHub : <a href="https://github.com/Danielleseuh-droid" target="_blank">Danielleseuh-droid</a>
-    </p>
-  </section>
+  </p>
+</section>
 
 </body>
 </html>
